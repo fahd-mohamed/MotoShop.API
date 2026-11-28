@@ -1,0 +1,6 @@
+@MotoShop_HostAddress = http://localhost:5056
+
+GET {{MotoShop_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
