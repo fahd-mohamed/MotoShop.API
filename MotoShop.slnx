@@ -2,5 +2,5 @@
   <Project Path="MotoShop.Application/MotoShop.Application.csproj" />
   <Project Path="MotoShop.Domain/MotoShop.Domain.csproj" />
   <Project Path="MotoShop.Infrastructure/MotoShop.Infrastructure.csproj" />
-  <Project Path="MotoShop/MotoShop.csproj" />
+  <Project Path="MotoShop/MotoShop.API.csproj" />
 </Solution>
